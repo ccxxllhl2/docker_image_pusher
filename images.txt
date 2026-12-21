@@ -1,3 +1,2 @@
-n8nio/n8n
 minio/aistor/minio
 pgvector/pgvector:pg17
